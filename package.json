@@ -7,6 +7,9 @@
     "start": "node server.js",
     "test": "node --test tests/anime-logic.test.js"
   },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "keywords": ["anime", "jikan", "express", "recommendations"],
   "license": "MIT",
   "dependencies": {

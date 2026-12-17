@@ -356,6 +356,10 @@ test("Express app routes handle genres, validation, suggestions, search, and sta
     const homeRes = await fetch(`${base}/`);
     assert.equal(homeRes.status, 200);
 
+    const healthRes = await fetch(`${base}/health`);
+    assert.equal(healthRes.status, 200);
+    assert.deepEqual(await healthRes.json(), { ok: true });
+
     const watchLaterRes = await fetch(`${base}/watch-later.html`);
     assert.equal(watchLaterRes.status, 200);
 

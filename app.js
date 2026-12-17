@@ -9,6 +9,10 @@ const __dirname = path.dirname(__filename);
 export function createApp(jikanClient) {
   const app = express();
 
+  app.get("/health", (_req, res) => {
+    res.status(200).json({ ok: true });
+  });
+
   app.get("/api/genres", async (_req, res, next) => {
     try {
       const result = await jikanClient.getGenres();
