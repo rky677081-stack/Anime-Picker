@@ -1,0 +1,15 @@
+{
+  "name": "anime-picker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A local Express + vanilla JS web app that suggests anime from the Jikan API with 24-hour caching and rate limiting.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/anime-logic.test.js"
+  },
+  "keywords": ["anime", "jikan", "express", "recommendations"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

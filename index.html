@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Picker — Find Anime by Type</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("animePicker.theme");
+        if (theme === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-logo-wrap" aria-hidden="true">
+          <img class="brand-logo" src="assets/logo.jpg" alt="" />
+        </span>
+        <span>Anime Picker</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link is-active" href="index.html">Discover</a>
+        <a class="nav-link" href="watch-later.html">
+          Watch Later
+          <span id="watch-later-count" class="nav-badge">0</span>
+        </a>
+        <button id="theme-toggle" class="btn btn-ghost theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span id="theme-icon" aria-hidden="true">🌙</span>
+          <span id="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero-section">
+      <h1>Find your next anime</h1>
+      <p class="hero-subtitle">
+        Pick one or more anime types from MyAnimeList (via Jikan), get suggestions ranked by match score, or search directly by title.
+      </p>
+
+      <div class="search-wrap" role="search">
+        <label class="sr-only" for="title-search">Search anime by title</label>
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          id="title-search"
+          class="search-input"
+          type="search"
+          placeholder="Search anime by title (e.g. Frieren, Death Note, Haikyu)..."
+          autocomplete="off"
+        />
+        <button id="clear-search" class="clear-search-btn" type="button" hidden aria-label="Clear search">
+          ×
+        </button>
+      </div>
+    </section>
+
+    <section id="search-results-section" class="results-section" hidden aria-live="polite">
+      <div class="section-header">
+        <div>
+          <h2>Search Results</h2>
+          <p id="search-summary" class="section-meta"></p>
+        </div>
+      </div>
+      <div id="search-banner" class="feedback-banner" role="status" hidden></div>
+      <div id="search-grid" class="anime-grid"></div>
+      <p id="search-empty" class="empty-message" hidden></p>
+    </section>
+
+    <section class="picker-panel" aria-labelledby="picker-heading">
+      <div class="picker-header">
+        <div>
+          <h2 id="picker-heading">Choose anime types</h2>
+          <span id="dataset-count" class="section-meta"></span>
+        </div>
+        <div class="type-filter-controls">
+          <label class="sr-only" for="genre-filter-input">Filter anime genres and themes</label>
+          <input
+            id="genre-filter-input"
+            class="type-filter-input"
+            type="search"
+            placeholder="Filter genres & themes..."
+            autocomplete="off"
+          />
+          <button id="toggle-all-genres-btn" class="btn btn-ghost btn-sm" type="button" hidden>
+            Show all
+          </button>
+        </div>
+      </div>
+
+      <p id="genre-status" class="section-meta" hidden></p>
+      <div id="genre-buttons" class="genre-grid" role="group" aria-label="Anime types"></div>
+      <div class="genre-retry-wrap">
+        <button id="retry-genres-btn" class="btn btn-secondary" type="button" hidden>
+          Retry loading types
+        </button>
+      </div>
+
+      <div class="dub-filter-bar">
+        <span class="selected-label">Audio / Dub language:</span>
+        <div id="dub-buttons" class="dub-filter-grid" role="group" aria-label="Dub language filter"></div>
+      </div>
+
+      <div class="selected-bar" aria-live="polite">
+        <span class="selected-label">Selected:</span>
+        <div id="selected-chips" class="selected-chips">
+          <span class="selected-placeholder">None yet — pick one or more types above.</span>
+        </div>
+        <button id="clear-types-btn" class="btn-link" type="button" hidden>Clear all</button>
+      </div>
+
+      <div class="picker-actions">
+        <button id="suggest-btn" class="btn btn-primary" type="button">
+          Suggest anime
+        </button>
+        <button id="show-another-btn" class="btn btn-secondary" type="button" hidden>
+          Show another
+        </button>
+      </div>
+
+      <div id="feedback-banner" class="feedback-banner" role="status" hidden></div>
+    </section>
+
+    <section id="suggestions-section" class="results-section" hidden aria-live="polite">
+      <div class="section-header">
+        <div>
+          <h2>Suggested for you</h2>
+          <p id="suggestions-summary" class="section-meta"></p>
+        </div>
+        <button id="show-another-top-btn" class="btn btn-secondary" type="button" hidden>
+          Show another
+        </button>
+      </div>
+      <div id="suggestions-grid" class="anime-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Powered by Jikan API (cached for 24h on the local server) • Watch Later saved in your browser.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+{
+  "anime": [
+    {
+      "id": "naruto",
+      "title": "Naruto",
+      "aliases": ["Naruto Shippuden", "Naruto: Shippuden"],
+      "colors": ["#ff7a18", "#1b365d", "#ffb347", "#0f1e36"],
+      "particle": "leaves",
+      "mood": "energetic"
+    },
+    {
+      "id": "one-piece",
+      "title": "One Piece",
+      "aliases": ["ONE PIECE"],
+      "colors": ["#f5b700", "#0077b6", "#00b4d8", "#03045e"],
+      "particle": "bubbles",
+      "mood": "adventurous"
+    },
+    {
+      "id": "attack-on-titan",
+      "title": "Attack on Titan",
+      "aliases": ["Shingeki no Kyojin"],
+      "colors": ["#8b0000", "#2f3238", "#5a5f66", "#1a0a0a"],
+      "particle": "ash",
+      "mood": "tense"
+    },
+    {
+      "id": "my-hero-academia",
+      "title": "My Hero Academia",
+      "aliases": ["Boku no Hero Academia"],
+      "colors": ["#16a34a", "#facc15", "#0ea5e9", "#14532d"],
+      "particle": "speed-lines",
+      "mood": "bold"
+    },
+    {
+      "id": "violet-evergarden",
+      "title": "Violet Evergarden",
+      "aliases": [],
+      "colors": ["#7c3aed", "#d4af37", "#c4b5fd", "#2e1065"],
+      "particle": "petals",
+      "mood": "calm"
+    },
+    {
+      "id": "demon-slayer",
+      "title": "Demon Slayer",
+      "aliases": ["Kimetsu no Yaiba", "Demon Slayer: Kimetsu no Yaiba"],
+      "colors": ["#991b1b", "#0d9488", "#f97316", "#111827"],
+      "particle": "embers",
+      "mood": "dramatic"
+    },
+    {
+      "id": "jujutsu-kaisen",
+      "title": "Jujutsu Kaisen",
+      "aliases": ["JUJUTSU KAISEN"],
+      "colors": ["#1e1b4b", "#dc2626", "#3b82f6", "#09090b"],
+      "particle": "sparks",
+      "mood": "intense"
+    },
+    {
+      "id": "frieren",
+      "title": "Frieren: Beyond Journey's End",
+      "aliases": ["Sousou no Frieren"],
+      "colors": ["#38bdf8", "#a7f3d0", "#6366f1", "#1e293b"],
+      "particle": "petals",
+      "mood": "serene"
+    },
+    {
+      "id": "solo-leveling",
+      "title": "Solo Leveling",
+      "aliases": ["Ore dake Level Up na Ken"],
+      "colors": ["#6d28d9", "#2563eb", "#0f172a", "#a855f7"],
+      "particle": "sparks",
+      "mood": "fierce"
+    },
+    {
+      "id": "chainsaw-man",
+      "title": "Chainsaw Man",
+      "aliases": [],
+      "colors": ["#dc2626", "#f59e0b", "#18181b", "#7f1d1d"],
+      "particle": "embers",
+      "mood": "chaotic"
+    },
+    {
+      "id": "death-note",
+      "title": "Death Note",
+      "aliases": [],
+      "colors": ["#111827", "#7f1d1d", "#4b5563", "#030712"],
+      "particle": "ash",
+      "mood": "suspenseful"
+    },
+    {
+      "id": "fullmetal-alchemist-brotherhood",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "aliases": ["Hagane no Renkinjutsushi"],
+      "colors": ["#b91c1c", "#eab308", "#334155", "#1c1917"],
+      "particle": "sparks",
+      "mood": "epic"
+    },
+    {
+      "id": "spy-x-family",
+      "title": "Spy x Family",
+      "aliases": ["SPY x FAMILY"],
+      "colors": ["#ec4899", "#10b981", "#f59e0b", "#1e293b"],
+      "particle": "stars",
+      "mood": "playful"
+    },
+    {
+      "id": "steins-gate",
+      "title": "Steins;Gate",
+      "aliases": [],
+      "colors": ["#0f766e", "#f59e0b", "#1e293b", "#111827"],
+      "particle": "stars",
+      "mood": "mysterious"
+    },
+    {
+      "id": "cowboy-bebop",
+      "title": "Cowboy Bebop",
+      "aliases": [],
+      "colors": ["#1e3a8a", "#d97706", "#7c2d12", "#0f172a"],
+      "particle": "stars",
+      "mood": "jazzy"
+    },
+    {
+      "id": "hunter-x-hunter",
+      "title": "Hunter x Hunter",
+      "aliases": ["Hunter x Hunter (2011)"],
+      "colors": ["#15803d", "#facc15", "#0284c7", "#14532d"],
+      "particle": "leaves",
+      "mood": "adventurous"
+    },
+    {
+      "id": "vinland-saga",
+      "title": "Vinland Saga",
+      "aliases": [],
+      "colors": ["#475569", "#0f766e", "#94a3b8", "#0f172a"],
+      "particle": "snow",
+      "mood": "solemn"
+    },
+    {
+      "id": "cyberpunk-edgerunners",
+      "title": "Cyberpunk: Edgerunners",
+      "aliases": [],
+      "colors": ["#facc15", "#ec4899", "#06b6d4", "#18181b"],
+      "particle": "speed-lines",
+      "mood": "electric"
+    },
+    {
+      "id": "haikyu",
+      "title": "Haikyu!!",
+      "aliases": ["Haikyuu!!"],
+      "colors": ["#f97316", "#1e293b", "#fbbf24", "#0f172a"],
+      "particle": "speed-lines",
+      "mood": "energetic"
+    },
+    {
+      "id": "blue-lock",
+      "title": "Blue Lock",
+      "aliases": ["BLUELOCK"],
+      "colors": ["#1d4ed8", "#38bdf8", "#0f172a", "#020617"],
+      "particle": "speed-lines",
+      "mood": "fierce"
+    },
+    {
+      "id": "your-lie-in-april",
+      "title": "Your Lie in April",
+      "aliases": ["Shigatsu wa Kimi no Uso"],
+      "colors": ["#f472b6", "#fde047", "#93c5fd", "#fdf2f8"],
+      "particle": "petals",
+      "mood": "bittersweet"
+    },
+    {
+      "id": "bocchi-the-rock",
+      "title": "Bocchi the Rock!",
+      "aliases": [],
+      "colors": ["#f472b6", "#fbbf24", "#3b82f6", "#312e81"],
+      "particle": "stars",
+      "mood": "upbeat"
+    },
+    {
+      "id": "one-punch-man",
+      "title": "One-Punch Man",
+      "aliases": [],
+      "colors": ["#eab308", "#dc2626", "#f8fafc", "#1e293b"],
+      "particle": "speed-lines",
+      "mood": "bold"
+    },
+    {
+      "id": "mob-psycho-100",
+      "title": "Mob Psycho 100",
+      "aliases": [],
+      "colors": ["#9333ea", "#ec4899", "#22d3ee", "#1e1b4b"],
+      "particle": "sparks",
+      "mood": "electric"
+    },
+    {
+      "id": "horimiya",
+      "title": "Horimiya",
+      "aliases": [],
+      "colors": ["#fb7185", "#fdba74", "#60a5fa", "#4c1d95"],
+      "particle": "petals",
+      "mood": "warm"
+    },
+    {
+      "id": "code-geass",
+      "title": "Code Geass",
+      "aliases": ["Code Geass: Lelouch of the Rebellion"],
+      "colors": ["#991b1b", "#6b21a8", "#eab308", "#09090b"],
+      "particle": "sparks",
+      "mood": "dramatic"
+    },
+    {
+      "id": "re-zero",
+      "title": "Re:ZERO",
+      "aliases": ["Re:ZERO -Starting Life in Another World-"],
+      "colors": ["#7e22ce", "#e11d48", "#c4b5fd", "#1e1b4b"],
+      "particle": "ash",
+      "mood": "tense"
+    },
+    {
+      "id": "sword-art-online",
+      "title": "Sword Art Online",
+      "aliases": [],
+      "colors": ["#0284c7", "#38bdf8", "#1e293b", "#0f172a"],
+      "particle": "sparks",
+      "mood": "adventurous"
+    },
+    {
+      "id": "dragon-ball",
+      "title": "Dragon Ball",
+      "aliases": ["Dragon Ball Z", "Dragon Ball Super", "Dragon Ball Daima"],
+      "colors": ["#f97316", "#facc15", "#1d4ed8", "#7c2d12"],
+      "particle": "sparks",
+      "mood": "energetic"
+    },
+    {
+      "id": "bleach",
+      "title": "Bleach",
+      "aliases": ["BLEACH"],
+      "colors": ["#f97316", "#0f172a", "#38bdf8", "#18181b"],
+      "particle": "embers",
+      "mood": "bold"
+    },
+    {
+      "id": "black-clover",
+      "title": "Black Clover",
+      "aliases": [],
+      "colors": ["#18181b", "#16a34a", "#dc2626", "#334155"],
+      "particle": "sparks",
+      "mood": "fierce"
+    },
+    {
+      "id": "dan-da-dan",
+      "title": "DAN DA DAN",
+      "aliases": ["Dan Da Dan", "Dandadan"],
+      "colors": ["#ef4444", "#a855f7", "#22d3ee", "#18181b"],
+      "particle": "speed-lines",
+      "mood": "wild"
+    },
+    {
+      "id": "kaiju-no-8",
+      "title": "Kaiju No. 8",
+      "aliases": ["Kaiju No 8"],
+      "colors": ["#06b6d4", "#1e293b", "#84cc16", "#09090b"],
+      "particle": "ash",
+      "mood": "intense"
+    },
+    {
+      "id": "mashle",
+      "title": "MASHLE: MAGIC AND MUSCLES",
+      "aliases": ["Mashle"],
+      "colors": ["#eab308", "#3b82f6", "#1e1b4b", "#312e81"],
+      "particle": "stars",
+      "mood": "playful"
+    },
+    {
+      "id": "spirited-away",
+      "title": "Spirited Away",
+      "aliases": ["Sen to Chihiro no Kamikakushi"],
+      "colors": ["#be123c", "#f59e0b", "#0f766e", "#1e293b"],
+      "particle": "fireflies",
+      "mood": "magical"
+    },
+    {
+      "id": "your-name",
+      "title": "Your Name.",
+      "aliases": ["Kimi no Na wa."],
+      "colors": ["#2563eb", "#ec4899", "#f97316", "#1e1b4b"],
+      "particle": "stars",
+      "mood": "dreamy"
+    },
+    {
+      "id": "suzume",
+      "title": "Suzume",
+      "aliases": ["Suzume no Tojimari"],
+      "colors": ["#0284c7", "#f43f5e", "#facc15", "#1e293b"],
+      "particle": "petals",
+      "mood": "hopeful"
+    },
+    {
+      "id": "evangelion",
+      "title": "Neon Genesis Evangelion",
+      "aliases": ["Evangelion"],
+      "colors": ["#6b21a8", "#22c55e", "#dc2626", "#09090b"],
+      "particle": "ash",
+      "mood": "brooding"
+    },
+    {
+      "id": "tokyo-ghoul",
+      "title": "Tokyo Ghoul",
+      "aliases": [],
+      "colors": ["#991b1b", "#18181b", "#475569", "#09090b"],
+      "particle": "ash",
+      "mood": "dark"
+    },
+    {
+      "id": "made-in-abyss",
+      "title": "Made in Abyss",
+      "aliases": [],
+      "colors": ["#0f766e", "#eab308", "#312e81", "#0f172a"],
+      "particle": "fireflies",
+      "mood": "mysterious"
+    },
+    {
+      "id": "mushishi",
+      "title": "Mushishi",
+      "aliases": [],
+      "colors": ["#15803d", "#86efac", "#1e3a34", "#0f172a"],
+      "particle": "fireflies",
+      "mood": "calm"
+    },
+    {
+      "id": "clannad",
+      "title": "Clannad",
+      "aliases": ["CLANNAD"],
+      "colors": ["#f472b6", "#38bdf8", "#fde047", "#312e81"],
+      "particle": "petals",
+      "mood": "emotional"
+    },
+    {
+      "id": "fruits-basket",
+      "title": "Fruits Basket",
+      "aliases": [],
+      "colors": ["#fb7185", "#f59e0b", "#34d399", "#312e81"],
+      "particle": "petals",
+      "mood": "warm"
+    },
+    {
+      "id": "toradora",
+      "title": "Toradora!",
+      "aliases": [],
+      "colors": ["#f97316", "#fb7185", "#60a5fa", "#431407"],
+      "particle": "stars",
+      "mood": "lively"
+    },
+    {
+      "id": "kaguya-sama",
+      "title": "Kaguya-sama: Love Is War",
+      "aliases": ["Kaguya-sama"],
+      "colors": ["#be123c", "#f43f5e", "#1e293b", "#fde047"],
+      "particle": "petals",
+      "mood": "witty"
+    },
+    {
+      "id": "gintama",
+      "title": "Gintama",
+      "aliases": ["Gintama°", "Gintama Season"],
+      "colors": ["#38bdf8", "#f8fafc", "#6366f1", "#1e293b"],
+      "particle": "petals",
+      "mood": "lively"
+    },
+    {
+      "id": "death-parade",
+      "title": "Death Parade",
+      "aliases": [],
+      "colors": ["#7c3aed", "#06b6d4", "#be123c", "#09090b"],
+      "particle": "sparks",
+      "mood": "mysterious"
+    },
+    {
+      "id": "erased",
+      "title": "ERASED",
+      "aliases": ["Boku dake ga Inai Machi"],
+      "colors": ["#1d4ed8", "#93c5fd", "#dc2626", "#0f172a"],
+      "particle": "snow",
+      "mood": "suspenseful"
+    },
+    {
+      "id": "monster",
+      "title": "Monster",
+      "aliases": [],
+      "colors": ["#334155", "#7f1d1d", "#94a3b8", "#09090b"],
+      "particle": "ash",
+      "mood": "tense"
+    },
+    {
+      "id": "psycho-pass",
+      "title": "Psycho-Pass",
+      "aliases": ["PSYCHO-PASS"],
+      "colors": ["#06b6d4", "#0f172a", "#3b82f6", "#020617"],
+      "particle": "speed-lines",
+      "mood": "sleek"
+    },
+    {
+      "id": "parasyte",
+      "title": "Parasyte: The Maxim",
+      "aliases": ["Kiseijuu"],
+      "colors": ["#15803d", "#dc2626", "#1e293b", "#09090b"],
+      "particle": "ash",
+      "mood": "tense"
+    },
+    {
+      "id": "hellsing",
+      "title": "Hellsing Ultimate",
+      "aliases": ["Hellsing"],
+      "colors": ["#991b1b", "#18181b", "#f59e0b", "#000000"],
+      "particle": "embers",
+      "mood": "gothic"
+    },
+    {
+      "id": "k-on",
+      "title": "K-On!",
+      "aliases": ["K-ON!"],
+      "colors": ["#fb923c", "#f472b6", "#38bdf8", "#fef08a"],
+      "particle": "stars",
+      "mood": "cheerful"
+    },
+    {
+      "id": "nana",
+      "title": "NANA",
+      "aliases": [],
+      "colors": ["#be123c", "#18181b", "#f472b6", "#312e81"],
+      "particle": "embers",
+      "mood": "passionate"
+    },
+    {
+      "id": "given",
+      "title": "Given",
+      "aliases": [],
+      "colors": ["#ea580c", "#3b82f6", "#cbd5e1", "#1e293b"],
+      "particle": "fireflies",
+      "mood": "heartfelt"
+    },
+    {
+      "id": "oshi-no-ko",
+      "title": "Oshi no Ko",
+      "aliases": ["【Oshi no Ko】"],
+      "colors": ["#ec4899", "#8b5cf6", "#38bdf8", "#1e1b4b"],
+      "particle": "stars",
+      "mood": "dazzling"
+    },
+    {
+      "id": "dr-stone",
+      "title": "Dr. STONE",
+      "aliases": ["Dr. Stone"],
+      "colors": ["#22c55e", "#eab308", "#0284c7", "#14532d"],
+      "particle": "sparks",
+      "mood": "inventive"
+    },
+    {
+      "id": "fire-force",
+      "title": "Fire Force",
+      "aliases": ["Enen no Shouboutai"],
+      "colors": ["#ea580c", "#facc15", "#0284c7", "#1c1917"],
+      "particle": "embers",
+      "mood": "fiery"
+    },
+    {
+      "id": "assassination-classroom",
+      "title": "Assassination Classroom",
+      "aliases": ["Ansatsu Kyoushitsu"],
+      "colors": ["#facc15", "#16a34a", "#1e293b", "#0f172a"],
+      "particle": "stars",
+      "mood": "lively"
+    },
+    {
+      "id": "overlord",
+      "title": "Overlord",
+      "aliases": ["OVERLORD"],
+      "colors": ["#7e22ce", "#eab308", "#991b1b", "#09090b"],
+      "particle": "embers",
+      "mood": "commanding"
+    },
+    {
+      "id": "tensura",
+      "title": "That Time I Got Reincarnated as a Slime",
+      "aliases": ["Tensei shitara Slime Datta Ken"],
+      "colors": ["#06b6d4", "#3b82f6", "#facc15", "#1e293b"],
+      "particle": "bubbles",
+      "mood": "adventurous"
+    },
+    {
+      "id": "mushoku-tensei",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "aliases": ["Mushoku Tensei"],
+      "colors": ["#15803d", "#f59e0b", "#0284c7", "#1e293b"],
+      "particle": "leaves",
+      "mood": "adventurous"
+    },
+    {
+      "id": "no-game-no-life",
+      "title": "No Game, No Life",
+      "aliases": ["No Game No Life"],
+      "colors": ["#ec4899", "#8b5cf6", "#06b6d4", "#facc15"],
+      "particle": "stars",
+      "mood": "vibrant"
+    },
+    {
+      "id": "apothecary-diaries",
+      "title": "The Apothecary Diaries",
+      "aliases": ["Kusuriya no Hitorigoto"],
+      "colors": ["#16a34a", "#be123c", "#f59e0b", "#1e293b"],
+      "particle": "petals",
+      "mood": "intriguing"
+    },
+    {
+      "id": "eighty-six",
+      "title": "86 EIGHTY-SIX",
+      "aliases": ["86"],
+      "colors": ["#dc2626", "#475569", "#0f172a", "#94a3b8"],
+      "particle": "ash",
+      "mood": "poignant"
+    },
+    {
+      "id": "gurren-lagann",
+      "title": "Tengen Toppa Gurren Lagann",
+      "aliases": ["Gurren Lagann"],
+      "colors": ["#ef4444", "#f97316", "#6366f1", "#09090b"],
+      "particle": "sparks",
+      "mood": "epic"
+    }
+  ],
+  "genres": {
+    "Action": { "colors": ["#ea580c", "#dc2626", "#1e293b"], "particle": "speed-lines", "mood": "bold" },
+    "Adventure": { "colors": ["#f59e0b", "#0284c7", "#15803d"], "particle": "leaves", "mood": "adventurous" },
+    "Comedy": { "colors": ["#facc15", "#fb923c", "#38bdf8"], "particle": "stars", "mood": "playful" },
+    "Drama": { "colors": ["#0f766e", "#6366f1", "#1e293b"], "particle": "petals", "mood": "emotional" },
+    "Ecchi": { "colors": ["#ec4899", "#f97316", "#4c1d95"], "particle": "stars", "mood": "lively" },
+    "Fantasy": { "colors": ["#7c3aed", "#0ea5e9", "#f59e0b"], "particle": "fireflies", "mood": "magical" },
+    "Horror": { "colors": ["#881337", "#18181b", "#4b5563"], "particle": "ash", "mood": "eerie" },
+    "Isekai": { "colors": ["#6366f1", "#06b6d4", "#f59e0b"], "particle": "fireflies", "mood": "adventurous" },
+    "Mahou Shoujo": { "colors": ["#ec4899", "#a855f7", "#fde047"], "particle": "stars", "mood": "dreamy" },
+    "Mecha": { "colors": ["#0284c7", "#ef4444", "#1e293b"], "particle": "sparks", "mood": "epic" },
+    "Music": { "colors": ["#ec4899", "#8b5cf6", "#38bdf8"], "particle": "stars", "mood": "upbeat" },
+    "Mystery": { "colors": ["#312e81", "#475569", "#0f172a"], "particle": "ash", "mood": "mysterious" },
+    "Psychological": { "colors": ["#4c1d95", "#be123c", "#0f172a"], "particle": "ash", "mood": "tense" },
+    "Romance": { "colors": ["#f43f5e", "#f472b6", "#fdba74"], "particle": "petals", "mood": "romantic" },
+    "Sci-Fi": { "colors": ["#06b6d4", "#2563eb", "#0f172a"], "particle": "speed-lines", "mood": "futuristic" },
+    "Slice of Life": { "colors": ["#22c55e", "#86efac", "#38bdf8"], "particle": "leaves", "mood": "calm" },
+    "Sports": { "colors": ["#2563eb", "#f97316", "#facc15"], "particle": "speed-lines", "mood": "energetic" },
+    "Supernatural": { "colors": ["#7e22ce", "#0d9488", "#1e1b4b"], "particle": "embers", "mood": "mystical" },
+    "Thriller": { "colors": ["#991b1b", "#334155", "#09090b"], "particle": "ash", "mood": "tense" },
+    "Suspense": { "colors": ["#991b1b", "#334155", "#09090b"], "particle": "ash", "mood": "tense" },
+    "Default": { "colors": ["#4f46e5", "#0ea5e9", "#8b5cf6"], "particle": "stars", "mood": "curated" }
+  }
+}
