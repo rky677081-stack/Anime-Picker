@@ -51,6 +51,7 @@
 
 html {
   background: var(--bg);
+  overflow-x: clip;
 }
 
 html,
@@ -65,9 +66,11 @@ body {
   color: var(--text);
   line-height: 1.55;
   min-height: 100vh;
+  overflow-x: clip;
   display: flex;
   flex-direction: column;
   transition: color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .site-header,
@@ -547,7 +550,7 @@ body {
 
 .anime-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1.15rem;
 }
 
@@ -715,8 +718,9 @@ body {
 
 .card-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.35rem 0.45rem;
   font-size: 0.86rem;
   color: var(--text-muted);
   margin-bottom: 0.65rem;
@@ -959,22 +963,145 @@ body {
   font-size: 0.84rem;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
+  .container {
+    padding: 0 0.9rem;
+  }
+
   .header-inner {
     flex-wrap: wrap;
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
+    gap: 0.55rem;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+    min-height: 56px;
+  }
+
+  .brand {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  .brand-logo-wrap {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.35rem;
+  }
+
+  .nav-link {
+    padding: 0.4rem 0.72rem;
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  .theme-toggle {
+    padding: 0.38rem 0.65rem;
   }
 
   .theme-toggle #theme-label {
     display: none;
   }
 
+  .main-content {
+    padding-top: 1.2rem;
+    padding-bottom: 2rem;
+  }
+
+  .hero-section {
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.94rem;
+    margin-bottom: 0.95rem;
+  }
+
+  .search-input {
+    font-size: 0.95rem;
+    padding: 0.72rem 2.4rem 0.72rem 2.45rem;
+  }
+
   .picker-panel {
-    padding: 1rem;
+    padding: 0.95rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .picker-header {
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .type-filter-controls {
+    width: 100%;
+  }
+
+  .type-filter-input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .genre-grid {
+    max-height: 215px;
+    gap: 0.42rem;
+  }
+
+  .genre-btn {
+    padding: 0.42rem 0.76rem;
+    font-size: 0.85rem;
+  }
+
+  .dub-filter-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .dub-filter-btn {
+    padding: 0.32rem 0.66rem;
+    font-size: 0.82rem;
+  }
+
+  .picker-actions {
+    gap: 0.55rem;
   }
 
   .picker-actions .btn {
-    flex: 1;
+    flex: 1 1 140px;
+    min-height: 44px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+
+  #show-another-top-btn,
+  #clear-watch-later-btn {
+    width: 100%;
+  }
+
+  .anime-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card-media {
+    height: 210px;
+  }
+
+  .card-body {
+    padding: 0.9rem 0.95rem 1rem;
+  }
+
+  .card-footer .btn {
+    min-height: 42px;
   }
 }
