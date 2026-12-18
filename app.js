@@ -6,11 +6,23 @@ import { JikanError } from "./lib/jikan-client.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-export function createApp(jikanClient) {
+export function createApp(jikanClient, backdropClient = null) {
   const app = express();
 
   app.get("/health", (_req, res) => {
     res.status(200).json({ ok: true });
+  });
+
+  app.get("/api/backdrop", async (req, res) => {
+    if (!backdropClient) {
+      return res.json({ url: null, resolution: "" });
+    }
+    const title = String(req.query.title || "").trim();
+    if (!title) {
+      return res.json({ url: null, resolution: "" });
+    }
+    const result = await backdropClient.getBackdrop(title);
+    return res.json(result);
   });
 
   app.get("/api/genres", async (_req, res, next) => {

@@ -12,6 +12,7 @@ import {
   shortenSynopsis,
 } from "../lib/anime-helpers.js";
 import { AniListFallbackClient } from "../lib/anilist-fallback.js";
+import { BackdropClient } from "../lib/backdrop-client.js";
 import { extractAniListLanguages, hasVerifiedHindiDub } from "../lib/dub-languages.js";
 import { JikanClient, JikanError } from "../lib/jikan-client.js";
 import { resolveThemeForAnime } from "../lib/theme-resolver.js";
@@ -520,6 +521,29 @@ test("JikanClient uses fallback client when Jikan fails and no Jikan cache exist
     assert.equal(resolveThemeForAnime({ title: "Demon Slayer: Kimetsu no Yaiba" }).mood, "dramatic");
     // Word-boundary check: "Banana Fish" should not match "NANA"
     assert.notEqual(resolveThemeForAnime({ title: "Banana Fish", types: ["Action"] }).mood, "passionate");
+
+    const backdropClient = new BackdropClient({
+      cacheDir,
+      minIntervalMs: 0,
+      sleepFn: async () => {},
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        json: async () => ({
+          data: [
+            {
+              purity: "sfw",
+              resolution: "3840x2160",
+              file_size: 1_200_000,
+              path: "https://w.wallhaven.cc/full/1k/wallhaven-1kdglv.jpg",
+            },
+          ],
+        }),
+      }),
+    });
+    const bd = await backdropClient.getBackdrop("Solo Leveling (Season 2)");
+    assert.equal(bd.url, "https://w.wallhaven.cc/full/1k/wallhaven-1kdglv.jpg");
+    assert.equal(bd.resolution, "3840x2160");
   } finally {
     fs.rmSync(cacheDir, { recursive: true, force: true });
   }
