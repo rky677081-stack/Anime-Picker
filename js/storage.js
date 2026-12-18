@@ -48,6 +48,7 @@ export function toggleWatchLater(anime) {
     id,
     title: anime.title,
     picture: anime.picture || "",
+    bannerImage: anime.bannerImage || "",
     types: Array.isArray(anime.types) ? anime.types : [],
     synopsis: anime.synopsis || "No synopsis available.",
     episodes: typeof anime.episodes === "number" ? anime.episodes : null,

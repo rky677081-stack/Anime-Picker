@@ -60,7 +60,7 @@ function renderWatchLater() {
 
   if (!selectedAnimeId || !savedAnime.some((a) => a.id === selectedAnimeId)) {
     selectedAnimeId = savedAnime[0].id;
-    animatedBackground.setAnime(savedAnime[0]);
+    animatedBackground.setAnimeList(savedAnime, 0);
   }
 
   for (const anime of savedAnime) {

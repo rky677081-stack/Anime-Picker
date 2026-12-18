@@ -4,6 +4,95 @@ const DEFAULT_THEME = {
   mood: "curated",
 };
 
+const FEATURED_ANIME_SLIDES = [
+  {
+    id: "slide-naruto",
+    title: "Naruto",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20-HHxhPj5JD13a.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20-dE6UHbFFg1A5.jpg",
+    theme: { colors: ["#ff7a18", "#1b365d", "#ffb347", "#0f1e36"], particle: "leaves", mood: "energetic" },
+  },
+  {
+    id: "slide-one-piece",
+    title: "One Piece",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg",
+    theme: { colors: ["#f5b700", "#0077b6", "#00b4d8", "#03045e"], particle: "bubbles", mood: "adventurous" },
+  },
+  {
+    id: "slide-solo-leveling",
+    title: "Solo Leveling",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151807-37yfQA3ym8PA.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151807-it355ZgzquUd.png",
+    theme: { colors: ["#6d28d9", "#2563eb", "#0f172a", "#a855f7"], particle: "sparks", mood: "fierce" },
+  },
+  {
+    id: "slide-bleach",
+    title: "Bleach",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/269-08ar2HJOUAuL.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx269-d2GmRkJbMopq.png",
+    theme: { colors: ["#f97316", "#0f172a", "#38bdf8", "#18181b"], particle: "embers", mood: "bold" },
+  },
+  {
+    id: "slide-dragon-ball-super",
+    title: "Dragon Ball Super",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21175-Qo9gdGPUm4Im.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21175-EH06qlfF8TnB.jpg",
+    theme: { colors: ["#f97316", "#facc15", "#1d4ed8", "#7c2d12"], particle: "sparks", mood: "energetic" },
+  },
+  {
+    id: "slide-attack-on-titan",
+    title: "Attack on Titan",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+    theme: { colors: ["#8b0000", "#2f3238", "#5a5f66", "#1a0a0a"], particle: "ash", mood: "tense" },
+  },
+  {
+    id: "slide-demon-slayer",
+    title: "Demon Slayer",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101922-33MtJGsUSxga.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101922-WBsBl0ClmgYL.jpg",
+    theme: { colors: ["#991b1b", "#0d9488", "#f97316", "#111827"], particle: "embers", mood: "dramatic" },
+  },
+  {
+    id: "slide-jujutsu-kaisen",
+    title: "Jujutsu Kaisen",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+    theme: { colors: ["#1e1b4b", "#dc2626", "#3b82f6", "#09090b"], particle: "sparks", mood: "intense" },
+  },
+  {
+    id: "slide-frieren",
+    title: "Frieren: Beyond Journey's End",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+    theme: { colors: ["#38bdf8", "#a7f3d0", "#6366f1", "#1e293b"], particle: "petals", mood: "serene" },
+  },
+  {
+    id: "slide-chainsaw-man",
+    title: "Chainsaw Man",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/127230-o8IRwCGVr9KW.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127230-DdP4vAdssLoz.png",
+    theme: { colors: ["#dc2626", "#f59e0b", "#18181b", "#7f1d1d"], particle: "embers", mood: "chaotic" },
+  },
+  {
+    id: "slide-mha",
+    title: "My Hero Academia",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21459-yeVkolGKdGUV.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+    theme: { colors: ["#16a34a", "#facc15", "#0ea5e9", "#14532d"], particle: "speed-lines", mood: "bold" },
+  },
+  {
+    id: "slide-violet-evergarden",
+    title: "Violet Evergarden",
+    bannerImage: "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21827-ROucgYiiiSpR.jpg",
+    picture: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21827-ubzq619ZA2E9.png",
+    theme: { colors: ["#7c3aed", "#d4af37", "#c4b5fd", "#2e1065"], particle: "petals", mood: "calm" },
+  },
+];
+
+const SLIDE_INTERVAL_MS = 6500;
+
 const STYLES = `
   .anime-bg-root {
     position: fixed;
@@ -17,33 +106,61 @@ const STYLES = `
     position: absolute;
     inset: 0;
     opacity: 0;
-    transition: opacity 0.8s ease;
-    will-change: opacity;
+    transform: translate3d(2.5%, 0, 0) scale(1.03);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    will-change: opacity, transform;
   }
 
   .anime-bg-layer.is-active {
     opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
   }
 
   .anime-bg-poster {
     position: absolute;
-    inset: -30px;
+    inset: -24px;
     background-size: cover;
-    background-position: center 20%;
-    filter: blur(28px) saturate(1.25);
-    transform: scale(1.08);
+    background-position: center 22%;
+    filter: blur(2px) saturate(1.15);
+    transform: translate3d(-1.5%, 0, 0) scale(1.06);
     opacity: 0;
     transition: opacity 0.8s ease;
   }
 
   .anime-bg-poster.is-loaded {
-    opacity: 0.42;
+    opacity: 0.72;
+    animation: animeBgSlidePan 12s ease-in-out infinite alternate;
+  }
+
+  .anime-bg-poster.is-cover-only.is-loaded {
+    filter: blur(12px) saturate(1.18);
+    opacity: 0.55;
+  }
+
+  @keyframes animeBgSlidePan {
+    0% {
+      transform: translate3d(-2%, -0.5%, 0) scale(1.06);
+    }
+    100% {
+      transform: translate3d(2%, 0.5%, 0) scale(1.11);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .anime-bg-layer {
+      transform: none;
+      transition: opacity 0.8s ease;
+    }
+    .anime-bg-poster.is-loaded {
+      animation: none;
+      transform: scale(1.03);
+    }
   }
 
   .anime-bg-gradient {
     position: absolute;
     inset: 0;
-    opacity: 0.82;
+    opacity: 0.62;
   }
 
   .anime-bg-canvas {
@@ -58,12 +175,12 @@ const STYLES = `
   .anime-bg-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(246, 247, 251, 0.44);
+    background: rgba(246, 247, 251, 0.52);
     transition: background-color 0.25s ease;
   }
 
   :root[data-theme="dark"] .anime-bg-overlay {
-    background: rgba(15, 18, 26, 0.5);
+    background: rgba(15, 18, 26, 0.58);
   }
 `;
 
@@ -93,10 +210,10 @@ function buildGradientCss(colors) {
   const c3 = palette[3] || palette[0];
 
   return [
-    `radial-gradient(circle at 18% 22%, ${hexToRgba(c0, 0.55)} 0%, transparent 52%)`,
-    `radial-gradient(circle at 82% 28%, ${hexToRgba(c1, 0.5)} 0%, transparent 54%)`,
-    `radial-gradient(circle at 52% 84%, ${hexToRgba(c2, 0.45)} 0%, transparent 58%)`,
-    `linear-gradient(135deg, ${hexToRgba(c0, 0.28)}, ${hexToRgba(c1, 0.24)} 48%, ${hexToRgba(c3, 0.34)})`,
+    `radial-gradient(circle at 18% 22%, ${hexToRgba(c0, 0.45)} 0%, transparent 55%)`,
+    `radial-gradient(circle at 82% 28%, ${hexToRgba(c1, 0.42)} 0%, transparent 55%)`,
+    `radial-gradient(circle at 52% 84%, ${hexToRgba(c2, 0.38)} 0%, transparent 58%)`,
+    `linear-gradient(135deg, ${hexToRgba(c0, 0.24)}, ${hexToRgba(c1, 0.2)} 48%, ${hexToRgba(c3, 0.3)})`,
   ].join(", ");
 }
 
@@ -114,9 +231,13 @@ class AnimatedBackgroundController {
     this.canvas = null;
     this.ctx = null;
     this.rafId = null;
+    this.slideTimerId = null;
+    this.slides = FEATURED_ANIME_SLIDES;
+    this.slideIndex = 0;
+    this.autoSlide = true;
     this.particles = [];
     this.theme = DEFAULT_THEME;
-    this.currentPictureUrl = "";
+    this.currentImageUrl = "";
     this.lastFrameAt = 0;
     this.reducedMotionQuery = null;
     this.prefersReducedMotion = false;
@@ -154,9 +275,8 @@ class AnimatedBackgroundController {
     window.addEventListener("resize", this.#handleResize);
     document.addEventListener("visibilitychange", this.#handleVisibilityChange);
 
-    this.#applyLayerTheme(this.layers[0], DEFAULT_THEME, "", ++this.themeToken);
     this.#resizeCanvas();
-    this.#rebuildParticles();
+    this.reset();
     this.#syncAnimationLoop();
   }
 
@@ -174,35 +294,88 @@ class AnimatedBackgroundController {
     return { el, poster, gradient };
   }
 
+  /**
+   * Show a specific anime's image & theme (pauses slideshow auto-advance while pinned).
+   */
   setAnime(anime) {
     if (!this.initialized) this.init();
+    this.autoSlide = false;
+    this.#stopSlideTimer();
+    this.#transitionToAnime(anime);
+  }
 
+  /**
+   * Slide across a list of anime (for example suggestion or search results).
+   */
+  setAnimeList(animeList, startIndex = 0) {
+    if (!this.initialized) this.init();
+    const list = Array.isArray(animeList) ? animeList.filter(Boolean) : [];
+    if (list.length === 0) {
+      this.reset();
+      return;
+    }
+
+    this.slides = list;
+    this.slideIndex = Math.max(0, Math.min(startIndex, list.length - 1));
+    this.autoSlide = list.length > 1;
+    this.#transitionToAnime(this.slides[this.slideIndex]);
+    this.#syncSlideTimer();
+  }
+
+  /**
+   * Return to the featured anime image slideshow (Naruto, One Piece, Solo Leveling, Bleach, Dragon Ball Super, etc.).
+   */
+  reset() {
+    if (!this.initialized) this.init();
+    this.slides = FEATURED_ANIME_SLIDES;
+    this.slideIndex = 0;
+    this.autoSlide = true;
+    this.#transitionToAnime(this.slides[0]);
+    this.#syncSlideTimer();
+  }
+
+  destroy() {
+    if (!this.initialized) return;
+    this.#stopLoop();
+    this.#stopSlideTimer();
+    window.removeEventListener("resize", this.#handleResize);
+    document.removeEventListener("visibilitychange", this.#handleVisibilityChange);
+    this.reducedMotionQuery?.removeEventListener?.("change", this.#handleReducedMotionChange);
+    this.root?.remove();
+    this.styleEl?.remove();
+    this.initialized = false;
+  }
+
+  #transitionToAnime(anime) {
     const nextTheme =
       anime?.theme && Array.isArray(anime.theme.colors) && anime.theme.colors.length >= 3
         ? anime.theme
         : DEFAULT_THEME;
-    const nextPicture = typeof anime?.picture === "string" ? anime.picture.trim() : "";
 
-    const sameTheme =
+    const bannerUrl = typeof anime?.bannerImage === "string" ? anime.bannerImage.trim() : "";
+    const coverUrl = typeof anime?.picture === "string" ? anime.picture.trim() : "";
+    const nextImageUrl = bannerUrl || coverUrl;
+    const isCoverOnly = !bannerUrl && Boolean(coverUrl);
+
+    const sameSlide =
       nextTheme.particle === this.theme.particle &&
       nextTheme.mood === this.theme.mood &&
       JSON.stringify(nextTheme.colors) === JSON.stringify(this.theme.colors) &&
-      nextPicture === this.currentPictureUrl;
+      nextImageUrl === this.currentImageUrl;
 
-    if (sameTheme) return;
+    if (sameSlide) return;
 
     const particleChanged = nextTheme.particle !== this.theme.particle;
     this.theme = nextTheme;
-    this.currentPictureUrl = nextPicture;
+    this.currentImageUrl = nextImageUrl;
 
     const nextIndex = this.activeLayerIndex === 0 ? 1 : 0;
     const currentLayer = this.layers[this.activeLayerIndex];
     const nextLayer = this.layers[nextIndex];
     const token = ++this.themeToken;
 
-    this.#applyLayerTheme(nextLayer, nextTheme, nextPicture, token);
+    this.#applyLayerTheme(nextLayer, nextTheme, nextImageUrl, isCoverOnly, token);
 
-    // Crossfade layers over 0.8s without flashing
     requestAnimationFrame(() => {
       if (token !== this.themeToken) return;
       nextLayer.el.classList.add("is-active");
@@ -219,39 +392,47 @@ class AnimatedBackgroundController {
     }
   }
 
-  reset() {
-    this.setAnime({ theme: DEFAULT_THEME, picture: "" });
-  }
-
-  destroy() {
-    if (!this.initialized) return;
-    this.#stopLoop();
-    window.removeEventListener("resize", this.#handleResize);
-    document.removeEventListener("visibilitychange", this.#handleVisibilityChange);
-    this.reducedMotionQuery?.removeEventListener?.("change", this.#handleReducedMotionChange);
-    this.root?.remove();
-    this.styleEl?.remove();
-    this.initialized = false;
-  }
-
-  #applyLayerTheme(layer, theme, pictureUrl, token) {
+  #applyLayerTheme(layer, theme, imageUrl, isCoverOnly, token) {
     layer.gradient.style.background = buildGradientCss(theme.colors);
-    layer.poster.classList.remove("is-loaded");
+    layer.poster.classList.remove("is-loaded", "is-cover-only");
     layer.poster.style.backgroundImage = "";
+    if (isCoverOnly) {
+      layer.poster.classList.add("is-cover-only");
+    }
 
-    if (!pictureUrl) return;
+    if (!imageUrl) return;
 
     const img = new Image();
     img.onload = () => {
       if (token !== this.themeToken) return;
-      layer.poster.style.backgroundImage = `url("${pictureUrl}")`;
+      layer.poster.style.backgroundImage = `url("${imageUrl}")`;
       requestAnimationFrame(() => {
         if (token === this.themeToken) {
           layer.poster.classList.add("is-loaded");
         }
       });
     };
-    img.src = pictureUrl;
+    img.src = imageUrl;
+  }
+
+  #syncSlideTimer() {
+    this.#stopSlideTimer();
+    if (!this.autoSlide || this.prefersReducedMotion || document.hidden || this.slides.length <= 1) {
+      return;
+    }
+
+    this.slideTimerId = setInterval(() => {
+      if (document.hidden || this.prefersReducedMotion || !this.autoSlide) return;
+      this.slideIndex = (this.slideIndex + 1) % this.slides.length;
+      this.#transitionToAnime(this.slides[this.slideIndex]);
+    }, SLIDE_INTERVAL_MS);
+  }
+
+  #stopSlideTimer() {
+    if (this.slideTimerId) {
+      clearInterval(this.slideTimerId);
+      this.slideTimerId = null;
+    }
   }
 
   #handleResize = () => {
@@ -268,11 +449,13 @@ class AnimatedBackgroundController {
 
   #handleVisibilityChange = () => {
     this.#syncAnimationLoop();
+    this.#syncSlideTimer();
   };
 
   #handleReducedMotionChange = (event) => {
     this.prefersReducedMotion = Boolean(event.matches);
     this.#syncAnimationLoop();
+    this.#syncSlideTimer();
   };
 
   #resizeCanvas() {
@@ -434,7 +617,6 @@ class AnimatedBackgroundController {
       ctx.arc(p.x, p.y, p.size * 0.65, 0, Math.PI * 2);
       ctx.fill();
     } else {
-      // ash, snow, stars
       ctx.fillStyle = p.color;
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.size * 0.6, 0, Math.PI * 2);

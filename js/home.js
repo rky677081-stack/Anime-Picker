@@ -381,7 +381,7 @@ async function runSuggestions({ isAnother = false } = {}) {
 
   if (items.length > 0) {
     state.selectedAnimeId = items[0].id;
-    animatedBackground.setAnime(items[0]);
+    animatedBackground.setAnimeList(items, 0);
   }
 
   renderSuggestionsGrid();
@@ -416,6 +416,11 @@ async function runTitleSearch(query) {
     els.searchGrid.innerHTML = "";
     els.searchEmpty.hidden = true;
     hideBanner(els.searchBanner);
+    if (state.currentSuggestions.length > 0) {
+      animatedBackground.setAnimeList(state.currentSuggestions, 0);
+    } else {
+      animatedBackground.reset();
+    }
     return;
   }
 
@@ -453,7 +458,7 @@ async function runTitleSearch(query) {
     els.searchEmpty.hidden = true;
     els.searchSummary.textContent = `Found ${state.searchResults.length} results for "${clean}"`;
     state.selectedAnimeId = state.searchResults[0].id;
-    animatedBackground.setAnime(state.searchResults[0]);
+    animatedBackground.setAnimeList(state.searchResults, 0);
     renderSearchGrid();
   } catch (err) {
     if (state.searchQuery.trim() !== clean) {
